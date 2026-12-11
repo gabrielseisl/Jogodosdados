@@ -1,0 +1,62 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #111827;
+}
+
+#main {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#corpo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.title {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.jogar {
+    width: 150px;
+    height: 55px;
+    border: 2px solid #22C55E;
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: Arial,sans-serif
+}
+
+.jogar:hover {
+    background: #22C55E;
+    color: black;
+    cursor: pointer;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #22C55E;
+}
