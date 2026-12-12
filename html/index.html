@@ -8,23 +8,28 @@
     <link rel="stylesheet" href="../css/normalize.css">
     <title>Menu</title>
 </head>
+
 <body>
-
     <div id="main">
-
         <div id="corpo">
-
             <div class="title">
                 <h1>Jogo Dos Dados</h1>
             </div>
-
             <div class="botoes">
                 <button class="jogar" onclick="window.location.href='jogo.html'">Jogar</button>
+                <button id="abrir" onclick="PopUp()" class="sobre">Sobre</button>
             </div>
-
+        
+            <div class="popup" id="popup">
+                <h2>Sobre</h2>
+                <p>
+                    Jogo feito para treino De Menus
+                    Usando JS Html E CSS
+                </p>
+                <button id="fechar">Fechar</button>
+            </div>
         </div>
-
     </div>
-
+    <script src="../js/jogo.js"></script>
 </body>
 </html>

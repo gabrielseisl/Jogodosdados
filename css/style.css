@@ -38,6 +38,7 @@ html, body {
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 25px;
 }
 
 .jogar {
@@ -59,4 +60,81 @@ html, body {
     cursor: pointer;
     transform: scale(1.08);
     box-shadow: 0 0 15px #22C55E;
+}
+
+.sobre {
+    width: 150px;
+    height: 55px;
+    border: 2px solid #22C55E;
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    font-family: Arial,sans-serif;
+
+}
+
+.sobre:hover {
+    background: #22C55E;
+    color: black;
+    cursor: pointer;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #22C55E;
+}
+
+.popup {
+    display: none;
+}
+
+.popup.open {
+    display: block;
+}
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    padding: 25px;
+    background-color: #1F2937;
+    border: 1px solid #22C55E;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+    z-index: 10;
+}
+
+.popup.open {
+    display: block;
+}
+
+.popup h2 {
+    color: #22C55E;
+    margin-bottom: 15px;
+}
+
+.popup p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+#fechar {
+    width: 100px;
+    padding: 10px;
+    background-color: #22C55E;
+    color: #111827;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#fechar:hover {
+    background-color: #16A34A;
 }
