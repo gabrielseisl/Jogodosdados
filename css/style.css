@@ -138,3 +138,9 @@ html, body {
 #fechar:hover {
     background-color: #16A34A;
 }
+
+a{
+  color: #16A34A;
+  font-weight: bold;
+  text-decoration: none;
+}
