@@ -27,6 +27,8 @@ html, body {
     gap: 30px;
 }
 
+
+
 .title {
     font-family: Arial, Helvetica, sans-serif;
     color: white;
@@ -35,8 +37,8 @@ html, body {
 }
 
 .title:hover {
-filter: drop-shadow(0px 5px 5px rgb(255, 255, 255));
-transition: 0.5s;
+    filter: drop-shadow(0px 5px 5px rgb(255, 255, 255));
+    transition: 0.5s;
 }
 .botoes {
     display: flex;
@@ -149,6 +151,10 @@ a{
   text-decoration: none;
 }
 
+a:hover {
+    filter: drop-shadow(0px 5px 5px #16A34A);
+    transition: 0.5s;
+}
 
 @media (max-width: 600px) {
 
