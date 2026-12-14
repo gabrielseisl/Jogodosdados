@@ -50,10 +50,10 @@ html, body {
 .jogar {
     width: 150px;
     height: 55px;
-    border: 2px solid #22C55E;
+    border: 2px solid #ffffff;
     border-radius: 10px;
-    background: transparent;
-    color: white;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
     font-size: 18px;
     font-weight: bold;
     transition: 0.3s;
@@ -61,20 +61,20 @@ html, body {
 }
 
 .jogar:hover {
-    background: #22C55E;
+    background: #f8f8f8;
     color: black;
     cursor: pointer;
     transform: scale(1.08);
-    box-shadow: 0 0 15px #22C55E;
+    box-shadow: 0 0 15px #ffffff;
 }
 
 .sobre {
     width: 150px;
     height: 55px;
-    border: 2px solid #22C55E;
+    border: 2px solid #ffffff;
     border-radius: 10px;
-    background: transparent;
-    color: white;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
     font-size: 18px;
     font-weight: bold;
     transition: 0.3s;
@@ -83,11 +83,11 @@ html, body {
 }
 
 .sobre:hover {
-    background: #22C55E;
+    background: #f8f8f8;
     color: black;
     cursor: pointer;
     transform: scale(1.08);
-    box-shadow: 0 0 15px #22C55E;
+    box-shadow: 0 0 15px #ffffff;
 }
 
 .popup {
@@ -107,11 +107,11 @@ html, body {
     width: 300px;
     padding: 25px;
     background-color: #1F2937;
-    border: 1px solid #22C55E;
+    border: 1px solid #ffffff;
     border-radius: 12px;
     color: white;
     text-align: center;
-    box-shadow: 0 0 15px rgba(34, 197, 94, 0.2);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
     z-index: 10;
 }
 
@@ -120,7 +120,7 @@ html, body {
 }
 
 .popup h2 {
-    color: #22C55E;
+    color: #ffffff;
     margin-bottom: 15px;
 }
 
@@ -133,7 +133,7 @@ html, body {
 #fechar {
     width: 100px;
     padding: 10px;
-    background-color: #22C55E;
+    background-color: #ffffff;
     color: #111827;
     border: none;
     border-radius: 8px;
@@ -141,9 +141,6 @@ html, body {
     cursor: pointer;
 }
 
-#fechar:hover {
-    background-color: #16A34A;
-}
 
 a{
   color: #16A34A;
