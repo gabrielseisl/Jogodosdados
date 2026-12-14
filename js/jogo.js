@@ -7,6 +7,13 @@ function rolarDado(){
     const valores = [];
     const imagens = [];
 
+    const quantidade = Number(numerododado);
+
+    if (!Number.isInteger(quantidade) || quantidade < 1 || quantidade > 100000) {
+        alert("Número muito alto");
+        return;
+    }
+
     for(let i = 0; i < numerododado; i++){
 
         const valor = Math.floor(Math.random() * 6) + 1;
