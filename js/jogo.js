@@ -16,13 +16,13 @@ function rolarDado(){
 
     tocarSomDado();
 
-    for(let i = 0; i < numerododado; i++){
+    for(let i = 0; i < quantidade; i++){
 
         const valor = Math.floor(Math.random() * 6) + 1;
 
         valores.push(valor);
 
-        imagens.push(`<img src="../dados_img/${valor}.png">`);;
+        imagens.push(`<img src="../dados_img/${valor}.png">`);
     }
     resultadodado.style.color = "white";
     resultadodado.textContent = `Dado: ${valores.join(', ')}`;
