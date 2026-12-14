@@ -14,6 +14,8 @@ function rolarDado(){
         return;
     }
 
+    tocarSomDado();
+
     for(let i = 0; i < numerododado; i++){
 
         const valor = Math.floor(Math.random() * 6) + 1;
