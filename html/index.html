@@ -37,6 +37,19 @@
             </div>
         </div>
     </div>
+     <script>
+        function verifica() {
+
+    let logado = localStorage.getItem("logado");
+
+    if (!logado) {
+        alert("Você precisa fazer login!");
+        window.location.href = "login.html";
+        return;
+    }
+}
+verifica();
+    </script>
     <script src="../js/menu.js"></script>
     <script src="../js/sons.js"></script>
 </body>
