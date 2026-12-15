@@ -10,9 +10,9 @@
 </head>
 <body>
     <div id="nav-bar">
-       <a href="./index.html">
-    <img class="seta" src="../img_jogo/seta-esquerda.png" alt="Voltar" width="40px" weight="30px">
-        </a>
+      <a href="./index.html" onclick="sessionStorage.setItem('reiniciarMusica', 'true')">
+    <img class="seta" src="../img_jogo/seta-esquerda.png" alt="Voltar" width="40px">
+    </a>
     </div>
     <div id="container">
         <h1>Jogo Dos Dados</h1>
@@ -21,6 +21,7 @@
         <button onclick="rolarDado()">Rolar</button>
         <div id="resultadodado"></div>
         <div id="imagemdado"></div>
+        <audio id="musicaJogo" loop><source src="../sounds/jogo.mp3" type="audio/mpeg"></audio>
     </div>
     <script src="../js/jogo.js"></script>
     <script src="../js/sons.js"></script>

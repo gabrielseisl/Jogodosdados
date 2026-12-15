@@ -31,10 +31,16 @@ Cada dado mostrará o valor obtido na rolagem. Os resultados também serão apre
 Para jogar novamente, basta alterar a quantidade de dados, se desejar, e clicar em Jogar mais uma vez.<br></h2>
 
 <h1>Agora é só começar! Aproveite o jogo e boa sorte nas suas rolagens.<br></h1>
+<audio id="musicaLobby" loop><source src="../sounds/lobby.mp3" type="audio/mpeg"></audio>
 
 <div class="dado-animado">
     <img src="../img_tutorial/dado_animado.png" alt="Dado">
 </div>
-
+<script src="../js/sons.js"></script>
+<script>
+    window.addEventListener("load", () => {
+        sincronizarMusica("musicaLobby");
+    });
+</script>
 </body>
 </html>

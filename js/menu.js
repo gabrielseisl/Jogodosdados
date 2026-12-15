@@ -12,5 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
          
     });
 });
-
+window.addEventListener("load", () => {
+    sincronizarMusica("musicaLobby");
+});
 
