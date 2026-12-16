@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -38,25 +39,46 @@ body {
     left: 20px;
 }
 
-.dado4{
+.dado4 {
     bottom: 20px;
     right: 20px;
 }
 
 h1 {
-    margin-bottom: 20px;
-    font-size: 100px;
+    margin-bottom: 15px;
+    font-size: 75px;
 }
 
 input {
+    display: block;
     width: 200px;
-    height: 35px;
-    font-size: 16px
+    height: 38px;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.senha-container {
+    position: relative;
+    width: 200px;
+    margin-top: 12px;
+}
+
+.senha-container input {
+    width: 100%;
+}
+
+.fa-eye {
+    position: absolute;
+    top: 11px;
+    right: 10px;
+    cursor: pointer;
+    color: black;
 }
 
 button {
-     width: 150px;
-    height: 55px;
+    width: 150px;
+    height: 45px;
+    margin-top: 8px;
     border: 2px solid #ffffff;
     border-radius: 10px;
     background: #ffffff;
@@ -64,27 +86,27 @@ button {
     font-size: 18px;
     font-weight: bold;
     transition: 0.3s;
-    font-family: Arial,sans-serif;
+    font-family: Arial, sans-serif;
     cursor: pointer;
 }
 
-button:hover{
+button:hover {
     background: #f8f8f8;
     color: black;
-    cursor: pointer;
     transform: scale(1.08);
     box-shadow: 0 0 15px #ffffff;
 }
 
 p {
     margin-top: 15px;
+    text-align: center;
 }
 
 a {
     color: white;
 }
 
-.dado1, .dado2, .dado3, .dado4  {
+.dado1, .dado2, .dado3, .dado4 {
     animation: girar 5s linear infinite;
 }
 
@@ -92,6 +114,7 @@ a {
     from {
         transform: rotate(0deg);
     }
+
     to {
         transform: rotate(360deg);
     }
