@@ -44,9 +44,6 @@ function sincronizarMusica(id) {
     });
 }
 
-
-
-
 const musicaJogo = document.getElementById("musicaJogo");
 
 function tocarMusicaJogo() {
