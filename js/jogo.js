@@ -18,7 +18,7 @@ function rolarDado(){
     tocarSomDado();
 
     for(let i = 0; i < quantidade; i++){
-        const valor = Math.floor(Math.random() * 6) + 1;
+        const valor = Math.floor(Math.random() * 7) + 1;
         valores.push(valor);
         imagens.push(`<img src="../dados_img/${valor}.png">`);
     }
